@@ -6,9 +6,9 @@
     "status": "UP"
   },
   "Pantis": {
-    "down_since": "2026-12-22T08:45:14.040010+00:00",
-    "notified_down": true,
+    "down_since": null,
+    "notified_down": false,
     "ssl_warned": false,
-    "status": "DOWN"
+    "status": "UP"
   }
 }
