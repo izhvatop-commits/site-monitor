@@ -833,3 +833,4 @@ datetime,site,status,http_code,response_time_sec,error_type
 2027-01-01 00:51:29,Pantis,UP,200,1.49,
 2027-01-01 05:14:01,Pantis,UP,200,1.9,
 2027-01-01 12:44:48,Pantis,UP,200,1.72,
+2027-01-01 20:45:31,Pantis,DOWN,,10.01,timeout
